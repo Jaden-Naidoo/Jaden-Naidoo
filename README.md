@@ -6,7 +6,7 @@
 
 ### About
 
-I'm a BSc IT (Data Science) student drawn to data, machine learning, and the kind of problems that matter outside a notebook.
+Data Scientist to data, machine learning, and the kind of problems that matter outside a notebook.
 
 It's about looking beyond the surface, making sense of the noise, and uncovering something meaningful along the way.
 
